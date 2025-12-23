@@ -1,0 +1,15 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Compilados
+*.o
+*.elf
+*.bin
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
